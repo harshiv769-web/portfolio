@@ -37,3 +37,4 @@ do {
     n++;
 } while (n < 3);
 
+document.getElementById("message").innerHTML = "Changed!";
