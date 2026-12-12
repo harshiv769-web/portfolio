@@ -38,3 +38,13 @@ do {
 } while (n < 3);
 
 document.getElementById("message").innerHTML = "Changed!";
+
+const title = document.getElementById("message");
+title.style.color = "red";
+title.style.fontSize = "40px";
+title.style.backgroundColor = "yellow";
+
+
+function sayHi() {
+    document.getElementById("greeting").innerHTML = "Hi there!";
+}
