@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: azure;
+}
+
+img {
+    width: 200px;
+}
+
+
+.card {
+    width: 300px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border: 3px solid purple;
+    border-radius: 12px;
+}
+
+
+#name {
+    color: purple;}
